@@ -1,3 +1,6 @@
+// Aurora Courier — entrypoint written for best-flight-game-20261219-1200.
+// The game itself lives in game/index.html (single static file, offline,
+// no network requests); this program hands it in with its screenshots.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
